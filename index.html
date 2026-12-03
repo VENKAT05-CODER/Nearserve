@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NearServe | Professional Local Services</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/handshake.png">
+    
+    <!-- Meta Tags for Professional Look -->
+    <meta name="description" content="Find trusted local service professionals near you. Book plumbers, electricians, cleaners, tutors and more.">
+    <meta name="keywords" content="local services, professionals, plumbers, electricians, cleaning, tutoring">
+    <meta property="og:title" content="NearServe - Professional Local Services">
+    <meta property="og:description" content="Connect with verified professionals in your neighborhood">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-pulse">
+                <i class="fas fa-hands-helping"></i>
+            </div>
+            <h3>NearServe</h3>
+            <p>Loading your professional service network...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-primary">Near</span><span class="logo-secondary">Serve</span>
+                </div>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">
+                    <i class="fas fa-home"></i> Home
+                </a>
+                <a href="#services" class="nav-link">
+                    <i class="fas fa-th-large"></i> Services
+                </a>
+                <a href="#how-it-works" class="nav-link">
+                    <i class="fas fa-play-circle"></i> How it Works
+                </a>
+                <a href="#professionals" class="nav-link">
+                    <i class="fas fa-users"></i> Professionals
+                </a>
+                <a href="#testimonials" class="nav-link">
+                    <i class="fas fa-star"></i> Reviews
+                </a>
+                <div class="nav-actions">
+                    <button class="btn btn-outline" id="loginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Sign In
+                    </button>
+                    <button class="btn btn-primary" id="signupBtn">
+                        <i class="fas fa-user-plus"></i> Join Free
+                    </button>
+                </div>
+            </div>
+
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Trusted by 10,000+ Professionals</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Find <span class="highlight">Verified</span> Professionals
+                        <span class="hero-subtitle">For Every Task</span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Connect with background-verified plumbers, electricians, cleaners, tutors, 
+                        and more skilled professionals in your neighborhood.
+                    </p>
+                    
+                    <div class="search-box">
+                        <div class="search-input">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="What service do you need? (e.g., Plumber, Electrician)">
+                        </div>
+                        <div class="search-input">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Enter your location">
+                        </div>
+                        <button class="btn btn-primary btn-search">
+                            <i class="fas fa-search"></i> Find Professionals
+                        </button>
+                    </div>
+                    
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Verified Background Checks</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star"></i>
+                            <span>4.8+ Average Rating</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Same-Day Service</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-header">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Professional">
+                            <div class="card-badge">Available Now</div>
+                        </div>
+                        <h4>John Carter</h4>
+                        <p>Certified Electrician</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8 (127 reviews)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-card card-2">
+                        <div class="card-header">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Professional">
+                            <div class="card-badge card-badge-busy">Booked</div>
+                        </div>
+                        <h4>Sarah Miller</h4>
+                        <p>Professional Cleaner</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0 (89 reviews)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Professional Service">
+                        <div class="image-badge">
+                            <i class="fas fa-play-circle"></i>
+                            <span>See How It Works</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Verified Professionals</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="2500">0</div>
+                        <div class="stat-label">Jobs Completed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="4.8">0</div>
+                        <div class="stat-label">Avg. Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">Satisfaction %</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <i class="fas fa-th-large"></i>
+                    <span>Popular Services</span>
+                </div>
+                <h2 class="section-title">Find the Right <span class="highlight">Professional</span></h2>
+                <p class="section-subtitle">Browse our most requested services</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Home Repair</h3>
+                    <p>Plumbing, electrical, carpentry, and general maintenance</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-clock"></i> Same-day service</span>
+                        <span><i class="fas fa-shield-alt"></i> Insured</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3>Cleaning</h3>
+                    <p>Home, office, deep cleaning, and post-construction cleanup</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-leaf"></i> Eco-friendly</span>
+                        <span><i class="fas fa-users"></i> Team service</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>Painting</h3>
+                    <p>Interior, exterior, wall textures, and decorative painting</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-palette"></i> Color consultation</span>
+                        <span><i class="fas fa-truck"></i> Free estimate</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Tech Support</h3>
+                    <p>Computer repair, network setup, smart home installation</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-certificate"></i> Certified</span>
+                        <span><i class="fas fa-headset"></i> 24/7 support</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Tutoring</h3>
+                    <p>Academic subjects, skills training, test preparation</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-graduation-cap"></i> Qualified</span>
+                        <span><i class="fas fa-video"></i> Online available</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Pet Care</h3>
+                    <p>Pet sitting, grooming, walking, training, and veterinary</p>
+                    <div class="service-meta">
+                        <span><i class="fas fa-heart"></i> Pet lovers</span>
+                        <span><i class="fas fa-home"></i> In-home service</span>
+                    </div>
+                    <button class="btn btn-outline btn-service">
+                        <i class="fas fa-arrow-right"></i> Find Professionals
+                    </button>
+                </div>
+            </div>
+            
+            <div class="section-footer">
+                <a href="#" class="btn btn-text">
+                    View all services <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-label">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Simple Process</span>
+                </div>
+                <h2 class="section-title">How <span class="highlight">NearServe</span> Works</h2>
+                <p class="section-subtitle">Get your task done in four easy steps</p>
+            </div>
+            
+            <div class="steps-timeline">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Search & Compare</h3>
+                    <p>Find professionals in your area, compare ratings, reviews, and prices</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Book Instantly</h3>
+                    <p>Choose your preferred time slot and book with secure payment</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Get Work Done</h3>
+                    <p>Track professional's arrival, communicate in real-time, supervise work</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Rate & Review</h3>
+                    <p>Share your experience to help others find quality professionals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Ready to Get Started?</h2>
+                    <p>Join thousands of satisfied customers and skilled professionals</p>
+                    
+                    <div class="cta-buttons">
+                        <button class="btn btn-light" id="ctaFindPro">
+                            <i class="fas fa-search"></i> Find a Professional
+                        </button>
+                        <button class="btn btn-outline-light" id="ctaBecomePro">
+                            <i class="fas fa-user-plus"></i> Become a Professional
+                        </button>
+                    </div>
+                </div>
+                <div class="cta-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Happy Customer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-primary">Near</span><span class="logo-secondary">Serve</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Connecting skilled professionals with local customers for quality services.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Home Repair</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cleaning</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Painting</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Tech Support</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Tutoring</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Professionals</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>support@nearserve.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Service Street, Suite 100<br>San Francisco, CA 94107</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 NearServe. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
